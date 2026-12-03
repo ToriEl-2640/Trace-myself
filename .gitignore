@@ -17,3 +17,18 @@ local.properties
 .env
 debug.keystore
 *-debug.log
+
+# Local secrets / config
+.env
+.env.*
+!.env.example
+google-services.json
+*.jks
+*.keystore
+debug.keystore.base64
+my-upload-key.jks
+
+# Build outputs
+**/build/
+*.apk
+!APK_DOWNLOAD/app-debug.apk
